@@ -650,6 +650,182 @@
       color: #fff;
     }
 
+
+    /* Hybrid Visual Origin & Radical Shift Boxes */
+    .origin-visual-box {
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+      border: 1px solid #bae6fd;
+    }
+    .origin-visual-box h3 {
+      color: #0369a1;
+    }
+    .origin-flow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #bae6fd;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+    .origin-svg-wrap {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 6px;
+    }
+    .origin-steps {
+      flex: 1 1 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: #1e293b;
+    }
+    .origin-step-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .step-pill {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 3px 9px;
+      border-radius: 99px;
+      border: 1px solid #7dd3fc;
+    }
+    .step-arrow {
+      color: #0284c7;
+      font-weight: 800;
+    }
+    .radical-shift-box {
+      background: #f5f3ff;
+      border: 1px solid #ddd6fe;
+    }
+    .radical-shift-box h3 {
+      color: #6d28d9;
+    }
+    .radical-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .radical-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 1px solid #c4b5fd;
+      color: #4c1d95;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .confusable-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+    }
+    .confusable-box h3 {
+      color: #b45309;
+    }
+
+
+    /* 4단계 풀버전 정밀 분석 슬롯 */
+    .deep-routine-wrap {
+      display: none;
+      margin-bottom: 14px;
+      border: 1.5px solid #93c5fd;
+      border-radius: 14px;
+      background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.06);
+    }
+    .deep-routine-wrap.active {
+      display: block;
+    }
+    .deep-routine-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #bfdbfe;
+    }
+    .deep-routine-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .deep-routine-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: #2563eb;
+      color: #fff;
+      padding: 3px 9px;
+      border-radius: 99px;
+    }
+    .deep-stage-grid {
+      display: grid;
+      gap: 10px;
+    }
+    .deep-stage-card {
+      background: #ffffff;
+      border: 1px solid #dbeafe;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .deep-stage-card h4 {
+      margin: 0 0 6px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #1d4ed8;
+    }
+    .deep-stage-card p, .deep-stage-card ul {
+      margin: 0;
+      font-size: 0.92rem;
+      color: #1e293b;
+      line-height: 1.65;
+    }
+    .deep-stage-card ul {
+      padding-left: 18px;
+    }
+    .deep-stage-card.stage-story {
+      background: #fdf4ff;
+      border-color: #f5d0fe;
+    }
+    .deep-stage-card.stage-story h4 {
+      color: #86198f;
+    }
+    .deep-stage-card.stage-exam {
+      background: #fff1f2;
+      border-color: #fecdd3;
+    }
+    .deep-stage-card.stage-exam h4 {
+      color: #be123c;
+    }
+    .deep-collocation-box {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #e2e8f0;
+      font-size: 0.88rem;
+      color: #334155;
+    }
+
     @media (max-width: 600px) {
       .kanji-display { font-size: 2.6rem; }
       .input-group { flex-direction: column; }
@@ -758,6 +934,33 @@
         </div>
         <div class="tts-status" id="ttsStatus"></div>
 
+        <!-- 🧠 [4단계 풀버전 정밀 분석] 슬롯 (데이터 보유 단어 자동 활성화) -->
+        <div class="deep-routine-wrap" id="deepRoutineWrap">
+          <div class="deep-routine-header">
+            <h3 class="deep-routine-title" id="deepRoutineTitle">🧠 [4단계 뇌각인 풀버전 정밀 분석]</h3>
+            <span class="deep-routine-badge">4-STEP DEEP ANALYSIS</span>
+          </div>
+          <div class="deep-stage-grid">
+            <div class="deep-stage-card" id="deepStage1Box">
+              <h4>1️⃣ 🔊 소리 앵커 (Sound Anchor · 장단음 박자)</h4>
+              <p id="deepSoundAnchor"></p>
+            </div>
+            <div class="deep-stage-card stage-story" id="deepStage2Box">
+              <h4>2️⃣ 🎬 발음-의미 찰떡 연상 스토리 &amp; 실전 단골 매칭 문맥</h4>
+              <p id="deepStoryMnemonic"></p>
+              <div class="deep-collocation-box" id="deepCollocations" style="display:none;"></div>
+            </div>
+            <div class="deep-stage-card" id="deepStage3Box">
+              <h4>3️⃣ 🧩 한자 자원 &amp; 음·훈독 파생어 정밀 분해</h4>
+              <ul id="deepDerivatives"></ul>
+            </div>
+            <div class="deep-stage-card stage-exam" id="deepStage4Box">
+              <h4>4️⃣ 🚨 시험지 핵심 출제 포인트 (독학사 &amp; JLPT 함정 컷)</h4>
+              <ul id="deepExamPoints"></ul>
+            </div>
+          </div>
+        </div>
+
         <div class="detail-grid">
           <div class="detail-box">
             <h3>📖 뜻 및 품사</h3>
@@ -769,9 +972,22 @@
             <p id="fbPhonetic"></p>
           </div>
 
-          <div class="detail-box">
-            <h3>🧩 한자 좌우 · 구조 해부</h3>
+          <div class="detail-box origin-visual-box" id="fbOriginBox">
+            <h3>🎨 어원 · 상형 기원 (원형 이미지 ➔ 한자 변천)</h3>
+            <p id="fbOriginText"></p>
+            <div class="origin-flow" id="fbOriginFlow" style="display:none;"></div>
+          </div>
+
+          <div class="detail-box radical-shift-box" id="fbRadicalBox">
+            <h3>🧬 좌우·상하 부수 분해 &amp; 의미 확장 원리</h3>
+            <div class="radical-tags" id="fbRadicalTags"></div>
             <ul id="fbStructure"></ul>
+            <p id="fbRadicalShift" style="margin-top:6px; font-weight:600; color:#4c1d95;"></p>
+          </div>
+
+          <div class="detail-box confusable-box" id="fbConfusableBox" style="display:none;">
+            <h3>⚠️ 헷갈리는 한자 · 동음이의어 비교</h3>
+            <p id="fbConfusable"></p>
           </div>
 
           <div class="detail-box">
@@ -838,13 +1054,50 @@
           <input type="text" id="newPhonetic" placeholder="예: 장음·촉음 없는 3박자 음독 명사입니다." />
         </div>
         <div class="form-row">
-          <label for="newStructure">한자 구조 분석 (줄바꿈으로 여러 줄 입력 가능)</label>
+          <label for="newOrigin">어원 · 상형 기원 (원형 그림/유래)</label>
+          <textarea id="newOrigin" rows="2" placeholder="예: 말(馬)을 갈아타고 쉬던 역참(駅)과 사람(員)이 합쳐진 글자"></textarea>
+        </div>
+        <div class="form-row">
+          <label for="newStructure">한자 좌우·상하 구조 분석 (줄바꿈으로 여러 줄 입력 가능)</label>
           <textarea id="newStructure" rows="2" placeholder="예: 駅(역 역) + 員(인원 원) → 역에서 일하는 직원"></textarea>
+        </div>
+        <div class="form-row">
+          <label for="newRadicalShift">부수 결합 시 의미 확장 원리</label>
+          <input type="text" id="newRadicalShift" placeholder="예: 馬(말 마) 부수가 붙어 교통·이동 장소의 뜻을 가짐" />
+        </div>
+        <div class="form-row">
+          <label for="newConfusable">헷갈리는 유사 한자 · 동음이의어 비교 (선택)</label>
+          <input type="text" id="newConfusable" placeholder="예: 訳(번역할 역: 言+尺)과 오른쪽 尺이 같으니 부수로 구별!" />
         </div>
         <div class="form-row">
           <label for="newMnemonic">초급자 연상 기억법 &amp; 암기 팁</label>
           <textarea id="newMnemonic" rows="2" placeholder="예: 역(에키)에서 일하는 인원(인) = 에키인!"></textarea>
         </div>
+        <details style="margin: 10px 0 12px; border: 1px solid #bfdbfe; border-radius: 10px; padding: 10px 12px; background: #f8fafc;">
+          <summary style="cursor: pointer; font-weight: 700; font-size: 0.85rem; color: #1d4ed8;">🧠 [선택] 4단계 뇌각인 풀버전 정밀 분석 입력하기</summary>
+          <div style="margin-top: 10px;">
+            <div class="form-row">
+              <label for="newSoundAnchor">1단계: 소리 앵커 (음절·장단음 분해)</label>
+              <input type="text" id="newSoundAnchor" placeholder="예: しょう (쇼-) + きょく (쿄쿠) + てき (테키)" />
+            </div>
+            <div class="form-row">
+              <label for="newStoryMnemonic">2단계: 발음-의미 연상 스토리</label>
+              <textarea id="newStoryMnemonic" rows="2" placeholder="예: 쇼파에서 쿄륵 한숨 쉬며 구석으로 기죽어 빠진 소극적!"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="newCollocations">실전 단골 매칭 문맥 (줄바꿈으로 구분)</label>
+              <textarea id="newCollocations" rows="2" placeholder="예: 소극적인 태도 ➔ 消極的な 態度 (たいど)"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="newDerivatives">3단계: 한자 자원 &amp; 음·훈독 파생어 (줄바꿈으로 구분)</label>
+              <textarea id="newDerivatives" rows="3" placeholder="예: [消] 사라질 소 ➔ 氵 + 肖&#10;반의어: 積極的 (せっきょくてき - 적극적)"></textarea>
+            </div>
+            <div class="form-row" style="margin-bottom:0;">
+              <label for="newExamPoints">4단계: 시험지 핵심 출제 포인트 (줄바꿈으로 구분)</label>
+              <textarea id="newExamPoints" rows="3" placeholder="예: 1. 반의어 쌍둥이: 消極的 vs 積極的&#10;2. 장음 함정: 消는 항상 장음 しょう"></textarea>
+            </div>
+          </div>
+        </details>
         <div class="checkbox-row">
           <input type="checkbox" id="newHasPhonetic" />
           <label for="newHasPhonetic" style="margin:0;">장음/촉음 주의 배지 표시</label>
@@ -2646,15 +2899,32 @@
       },
       {
         kanji: "消極的だ", kana: "しょうきょくてきだ", kr: "쇼우쿄쿠테키다",
-        accepts: ["쇼우쿄쿠테키다", "쇼우쿄쿠테키"],
+        accepts: ["쇼우쿄쿠테키다", "쇼우쿄쿠테키", "쇼-쿄쿠테키다", "쇼-쿄쿠테키"],
         meaning: "소극적이다", pos: "형용동사(な형용사)", tags: ["NEW"], hasPhonetic: true,
         phoneticNote: "⚡ [장음 주의] 消(しょう)는 '쇼(しょ)' + 'う(우)' 장음입니다. '쇼우쿄쿠테키다' 또는 '쇼-쿄쿠테키다'만 정답 인정됩니다.",
         structure: [
-          "消(사라질 소): 위축됨 [음독: しょう]",
-          "極(다할 극): 정도 [음독: きょく]",
-          "的(과녁 적): '~적' [음독: てき]"
+          "[消] 사라질 소 ➔ 氵(물 수) + 肖(닮을 초/작아질 초) ➔ 물이 스며들어 흔적 없이 사라지다 [음독: しょう]",
+          "[極] 다할 극 ➔ 木(나무 목) + 亟(끝 극) ➔ 대들보의 맨 꼭대기, 끝점, 극단 [음독: きょく]",
+          "[的] 과녁 적 ➔ 白(흰 백) + 勺(구기 작) ➔ '~적인' 형용사화 접미사 [음독: てき]"
         ],
-        mnemonic: "적극적이다(積極的だ: 세키쿄쿠테키다)의 반대말이 消極的だ(쇼우쿄쿠테키다)입니다."
+        mnemonic: "적극적이다(積極的だ: 셋쿄쿠테키다)의 반대말이 消極的だ(쇼우쿄쿠테키다)입니다.",
+        soundAnchor: "しょう (쇼-) + きょく (쿄쿠) + てき (테키) + だ (다) ➔ 첫 글자 消는 장음 しょう, 둘째 글자 極은 단음 きょく, 접미사 的는 てき!",
+        storyMnemonic: "\"쇼(しょー: 쇼파)에서 쿄(きょ: 쿄륵!) 한숨 쉬며 쿠(く: 구석으로) 테(て: 퇴각하듯) 키(き: 기죽어) 빠진 消極的(しょうきょくてき: 소극적)!\" ➔ 스스로 나서지 않고 물러서거나 움츠러드는 태도",
+        collocations: [
+          "소극적인 태도 ➔ 消極的な 態度 (たいど)",
+          "소극적으로 참여하다 ➔ 消極的に 参加する (さんかする)",
+          "소극적 대응 ➔ 消極的 対応 (たいおう)"
+        ],
+        derivatives: [
+          "한자 자원 형성: 기세나 의욕이 사그라들어(消) 끝자락(極)에 머무는 성질(的) ➔ 소극적 (消極的)",
+          "음독 파생어 (しょう / きょく): 積極的 (せっきょくてき - 적극적 ★반의어 1순위!) / 消去 (しょうきょ - 소거, 삭제) / 消費 (しょうひ - 소비) / 極端 (きょくたん - 극단) / 北極 (ほっきょく - 북극)",
+          "훈독 필수어 (きえる / けす): 消える (きえる - [2그룹 자동사] 사라지다, 꺼지다) / 消す (けす - [1그룹 타동사] 끄다, 지우다 ★電気を 消す 불을 끄다!)"
+        ],
+        examPoints: [
+          "1. 반의어 쌍둥이 1초 컷: 消極的 (しょうきょくてき: 소극적) vs 積極的 (せっきょくてき: 적극적) — 독해에서 태도·입장 대조 문제에 세트로 빈출!",
+          "2. 消의 장음 함정 (しょうきょくてき vs しょきょくてき): 消는 消費(しょうひ), 消去(しょうきょ), 消毒(しょうどく)처럼 항상 장음 しょう로 읽습니다.",
+          "3. 한자 모양 함정 (消 vs 清): 消는 오른쪽이 肖(작을 초/닮을 초)입니다. 푸를 청(青)이 들어간 清(せい / きよい: 맑을 청)과 구별하세요!"
+        ]
       },
       {
         kanji: "取り出す", kana: "とりだす", kr: "토리다스",
@@ -2905,8 +3175,8 @@
         phoneticNote: "장음·촉음 없는 2박자(ぬ+ぐ) 훈독 동사입니다. 마지막 'ぐ(구)' 탁음에 주의하세요.",
         structure: [
           "좌우 구조: 왼쪽 月 (육달 월/몸 육=사람의 몸과 피부) + 오른쪽 兌 (기쁠/바꿀 태)",
-          "脱(벗을 탈): 옷이나 신발을 벗다 [훈독: ぬ-ぐ]"
-          ""몸에서 겉에 걸친 것을 떼어 내다 ➔ 벗다(脱ぐ)"!"
+          "脱(벗을 탈): 옷이나 신발을 벗다 [훈독: ぬ-ぐ]",
+          "몸에서 겉에 걸친 것을 떼어 내다 ➔ 벗다(脱ぐ)!"
         ],
         mnemonic: "집에 들어가며 신발을 '누구(벗다)'!"
       },
@@ -4261,8 +4531,656 @@
           "経(지날 경): 시간이 흐르다 [훈독: た-つ]"
         ],
         mnemonic: "'3년이 지났다'는 3年が経つ(산넨가 타츠)!"
+      },
+      {
+        kanji: "掻き混ぜる", kana: "かきまぜる", kr: "카키마제루",
+        accepts: ["카키마제루"],
+        meaning: "휘젓다, 뒤섞다", pos: "타동사 2그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 5박자(か+き+ま+ぜ+る) 훈독 동사입니다. 'ぜ(제)' 탁음에 주의하세요.",
+        structure: [
+          "掻き(카키): 掻く(긁다·휘젓다)의 연용형",
+          "混ぜる(마제루): 섞다 [훈독: まぜ-る]"
+        ],
+        mnemonic: "국이나 반죽을 숟가락으로 슥슥 '카키마제루(휘젓다)'!"
+      },
+      {
+        kanji: "新鮮", kana: "しんせん", kr: "신센",
+        accepts: ["신센"],
+        meaning: "신선함, 신선", pos: "명사·형용동사 어간", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(し+ん+せ+ん) 음독 단어입니다.",
+        structure: [
+          "新(새 신): 새로움 [음독: しん]",
+          "鮮(고울 선): 싱싱함 [음독: せん]"
+        ],
+        mnemonic: "신(新=신) + 선(鮮=센) = 신센! 新鮮だ(신센다)와 함께 외우세요."
+      },
+      {
+        kanji: "翻訳", kana: "ほんやく", kr: "혼야쿠",
+        accepts: ["혼야쿠"],
+        meaning: "번역", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(ほ+ん+や+く) 음독 명사입니다.",
+        structure: [
+          "翻(뒤칠 번): 날개를 펄럭이며 뒤집음 [음독: ほん]",
+          "訳(번역할 역): 다른 언어로 옮김 [음독: やく]"
+        ],
+        mnemonic: "동사 '번역하다'는 訳す(야쿠스), 명사 '번역'은 翻訳(혼야쿠)!"
+      },
+      {
+        kanji: "なだらか", kana: "なだらか", kr: "나다라카",
+        accepts: ["나다라카"],
+        meaning: "완만함, 순탄함", pos: "형용동사(な형용사)", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 5박자(な+だ+ら+か) 형용동사입니다. 두 번째 'だ(다)' 탁음에 주의하세요.",
+        structure: [
+          "한자 표기는 滑らか/緩やか 등으로 쓰며, 언덕·곡선·변화 등이 가파르지 않고 완만한 모양을 뜻합니다."
+        ],
+        mnemonic: "경사가 완만한 언덕을 なだらかな坂(나다라카나 사카)라고 합니다."
+      },
+      {
+        kanji: "中旬", kana: "ちゅうじゅん", kr: "츄-쥰",
+        accepts: ["츄-쥰", "츄우쥰", "츄-준", "츄우준"],
+        meaning: "중순 (한 달의 11일~20일경)", pos: "명사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음+탁음 주의] 中(ちゅう)는 장음 '츄-'(또는 '츄우'), 旬(じゅん)은 탁음 '쥰'입니다.",
+        structure: [
+          "中(가운데 중): 한가운데 [음독: ちゅう]",
+          "旬(열흘 순): 열흘 기간 [음독: じゅん]"
+        ],
+        mnemonic: "초순(上旬: 죠-쥰) - 중순(中旬: 츄-쥰) - 하순(下旬: 게쥰)! 한 달 3단 세트입니다."
+      },
+      {
+        kanji: "緊張", kana: "きんちょう", kr: "킨쵸-",
+        accepts: ["킨쵸-", "킨쵸우"],
+        meaning: "긴장", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 주의] 張(ちょう)는 장음 '쵸-'(또는 '쵸우')입니다. 단음 '킨쵸'는 오답 처리됩니다.",
+        structure: [
+          "緊(조일 긴): 팽팽히 조임 [음독: きん]",
+          "張(베풀 장): 당겨 팽팽함 [음독: ちょう]"
+        ],
+        mnemonic: "발표 전에 '킨쵸- 스루(긴장하다)'!"
+      },
+      {
+        kanji: "測る", kana: "はかる", kr: "하카루",
+        accepts: ["하카루"],
+        meaning: "재다, 측정하다", pos: "타동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(は+か+る) 훈독 동사입니다.",
+        structure: [
+          "測(잴 측): 깊이·길이·온도 등을 재다 [훈독: はか-る]"
+        ],
+        mnemonic: "체온이나 길이를 재는 것이 測る(하카루)!"
+      },
+      {
+        kanji: " 맡다 (맡기다)", kana: "まかせる", kr: "마카세루",
+        accepts: ["마카세루"],
+        meaning: "맡기다, 일임하다 (소임을 맡다: 任に就く)", pos: "타동사 2그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(ま+か+せ+る) 훈독 동사입니다.",
+        structure: [
+          "任(맡길 임): 일이나 책임을 맡기다 [훈독: まか-せる]"
+        ],
+        mnemonic: "'내게 맡겨!'는 任せて(마카세테)!"
+      },
+      {
+        kanji: "縮小", kana: "しゅくしょう", kr: "슈쿠쇼-",
+        accepts: ["슈쿠쇼-", "슈쿠쇼우"],
+        meaning: "축소", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 주의] 小(しょう)는 장음 '쇼-'(또는 '쇼우')입니다.",
+        structure: [
+          "縮(줄일 축): 줄임 [음독: しゅく]",
+          "小(작을 소): 작게 함 [음독: しょう]"
+        ],
+        mnemonic: "확대(拡大)의 반대말이 縮小(슈쿠쇼- / 슈쿠쇼우)!"
+      },
+      {
+        kanji: "応対", kana: "おうたい", kr: "오-타이",
+        accepts: ["오-타이", "오우타이"],
+        meaning: "응대", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 주의] 応(おう)는 장음 '오-'(또는 '오우')이며, 뒤의 対(たい)는 단음 '타이'입니다.",
+        structure: [
+          "応(응할 응): 호응함 [음독: おう]",
+          "対(짝 대): 상대해 대응함 [음독: たい]"
+        ],
+        mnemonic: "고객 응대·전화 응대 모두 応対(오-타이 / 오우타이)!"
+      },
+      {
+        kanji: "満員", kana: "まんいん", kr: "만인",
+        accepts: ["만인"],
+        meaning: "만원 (정원이 다 참)", pos: "명사·형용동사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(ま+ん+い+ん) 음독 단어입니다. '만(まん)' + '인(いん)'을 끊어 읽습니다.",
+        structure: [
+          "満(찰 만): 가득 참 [음독: まん]",
+          "員(인원 원): 정원·사람 수 [음독: いん]"
+        ],
+        mnemonic: "출근길 만원전철은 満員電車(만인덴샤)!"
+      },
+      {
+        kanji: "発生する", kana: "はっせいする", kr: "핫세-스루",
+        accepts: ["핫세-스루", "핫세이스루"],
+        meaning: "발생하다", pos: "자동사 する동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [촉음+장음 주의] 発(はっ) 촉음과 生(せい) 장음('세-'/ '세이')을 정확히 지켜야 합니다.",
+        structure: [
+          "発(필 발): 생겨남 [음독: はっ]",
+          "生(날 생): 발생함 [음독: せい]"
+        ],
+        mnemonic: "문제나 사고가 발생하다는 問題が発生する(몬다이가 핫세-스루)!"
+      },
+      {
+        kanji: "見送る", kana: "みおくる", kr: "미오쿠루",
+        accepts: ["미오쿠루"],
+        meaning: "배웅하다, 전송하다", pos: "타동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(み+お+く+る) 훈독 동사입니다.",
+        structure: [
+          "見(미): 보다 [훈독: み-る]",
+          "送る(오쿠루): 보내다 [훈독: おく-る]"
+        ],
+        mnemonic: "역이나 공항에서 떠나는 사람을 배웅하는 것이 見送る(미오쿠루)!"
+      },
+      {
+        kanji: "慰める", kana: "なぐさめる", kr: "나구사메루",
+        accepts: ["나구사메루"],
+        meaning: "위로하다", pos: "타동사 2그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 5박자(な+ぐ+さ+め+る) 훈독 동사입니다. 'ぐ(구)' 탁음에 주의하세요.",
+        structure: [
+          "慰(위로할 위): 슬픔이나 괴로움을 달래어 위로하다 [훈독: なぐさ-める]"
+        ],
+        mnemonic: "슬퍼하는 친구를 따뜻하게 '나구사메루(위로하다)'!"
+      },
+      {
+        kanji: "ふらふら", kana: "ふらふら", kr: "후라후라",
+        accepts: ["후라후라"],
+        meaning: "휘청휘청, 비틀비틀, 흔들흔들", pos: "부사·형용동사·する동사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없이 'ふら'를 두 번 반복하는 의태어입니다.",
+        structure: [
+          "어지럽거나 기운이 빠져 휘청휘청 걷는 모양을 나타냅니다."
+        ],
+        mnemonic: "어지러워서 휘청휘청할 때 '후라후라'!"
+      },
+      {
+        kanji: "指示", kana: "しじ", kr: "시지",
+        accepts: ["시지"],
+        meaning: "지시", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 2박자(し+じ) 음독 명사입니다. 示는 탁음 'じ(지)'로 읽습니다.",
+        structure: [
+          "指(가리킬 지): 가리켜 일러줌 [음독: し]",
+          "示(보일 시): 보여줌 [음독: じ]"
+        ],
+        mnemonic: "상사의 지시는 上司の指示(죠-시노 시지)!"
+      },
+      {
+        kanji: "溜まる", kana: "たまる", kr: "타마루",
+        accepts: ["타마루"],
+        meaning: "쌓이다, 고이다", pos: "자동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(た+ま+る) 훈독 자동사입니다. (타동사 '쌓다·모으다'는 溜める/貯める[타메루])",
+        structure: [
+          "溜(물 고일 류): 물·먼지·일·피로 등이 쌓이고 고이다 [훈독: たま-る]"
+        ],
+        mnemonic: "피로나 먼지가 쌓이다 모두 溜まる(타마루)!"
+      },
+      {
+        kanji: "滞在", kana: "たいざい", kr: "타이자이",
+        accepts: ["타이자이"],
+        meaning: "체재, 체류", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(た+い+ざ+い) 음독 명사입니다. 在는 탁음 'ざい(자이)'로 읽습니다.",
+        structure: [
+          "滞(막힐 체): 머무름 [음독: たい]",
+          "在(있을 재): 머묾 [음독: ざい]"
+        ],
+        mnemonic: "호텔 체류·단기 체재 모두 滞在(타이자이)!"
+      },
+      {
+        kanji: "緩い", kana: "ゆるい", kr: "유루이",
+        accepts: ["유루이"],
+        meaning: "헐렁하다, 느슨하다, 완만하다", pos: "い형용사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(ゆ+る+い) 훈독 형용사입니다.",
+        structure: [
+          "緩(늦출 완): 헐렁하고 느슨하다 [훈독: ゆる-い]"
+        ],
+        mnemonic: "옷이나 매듭이 헐렁할 때 '유루이'!"
+      },
+      {
+        kanji: "怒鳴る", kana: "どなる", kr: "도나루",
+        accepts: ["도나루"],
+        meaning: "고함치다, 소리 지르다", pos: "자동사/타동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(ど+な+る) 훈독 동사입니다. 첫 글자 'ど(도)' 탁음에 주의하세요.",
+        structure: [
+          "怒(성낼 노): 화를 내며 크게 소리 지르다 [훈독: どな-る]"
+        ],
+        mnemonic: "화나서 큰소리치며 고함지르는 것이 怒鳴る(도나루)!"
+      },
+      {
+        kanji: "茹でる", kana: "ゆでる", kr: "유데루",
+        accepts: ["유데루"],
+        meaning: "삶다, 데치다", pos: "타동사 2그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(ゆ+で+る) 훈독 동사입니다. 'で(데)' 탁음에 주의하세요.",
+        structure: [
+          "茹(삶을 여): 끓는 물에 채소나 달걀·면 등을 삶거나 데치다 [훈독: ゆで-る]"
+        ],
+        mnemonic: "시금치나 달걀을 끓는 물에 '유데루(데치다·삶다)'!"
+      },
+      {
+        kanji: "伝わる", kana: "つたわる", kr: "츠타와루",
+        accepts: ["츠타와루", "쓰타와루"],
+        meaning: "전해지다, 전달되다, 전래되다", pos: "자동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(つ+た+わ+る) 훈독 자동사입니다. (타동사 '전하다'는 伝える[츠타에루])",
+        structure: [
+          "伝(전할 전): 마음·소식·전통 등이 전해지다 [훈독: 츠타-와루]"
+        ],
+        mnemonic: "진심이 전해지다는 気持ちが伝わる(키모치가 츠타와루)!"
+      },
+      {
+        kanji: "正直", kana: "しょうじき", kr: "쇼-지키",
+        accepts: ["쇼-지키", "쇼우지키"],
+        meaning: "정직, 솔직함", pos: "명사·형용동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 주의] 正(しょう)는 장음 '쇼-'(또는 '쇼우')이며, 直(じき)은 탁음 '지키'입니다.",
+        structure: [
+          "正(바를 정): 바름 [음독: しょう]",
+          "直(곧을 직): 곧음 [음독: じき]"
+        ],
+        mnemonic: "'솔직히 말하면'은 正直に言うと(쇼-지키니 이우토)!"
+      },
+      {
+        kanji: "離す", kana: "はなす", kr: "하나스",
+        accepts: ["하나스"],
+        meaning: "떼다, 떨어뜨리다, 간격을 벌리다", pos: "타동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(は+な+す) 훈독 타동사입니다. (자동사 '떨어지다'는 離れる[하나레루])",
+        structure: [
+          "離(떠날 리): 붙어 있던 것을 떼어 놓거나 거리를 두다 [훈독: はな-す]"
+        ],
+        mnemonic: "손을 떼다·간격을 벌리다 모두 離す(하나스)!"
+      },
+      {
+        kanji: "割引", kana: "わりびき", kr: "와리비키",
+        accepts: ["와리비키"],
+        meaning: "할인", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(わ+り+び+き) 훈독 복합명사입니다. 引(ひき)이 뒤로 오며 'びき' 탁음이 됩니다.",
+        structure: [
+          "割(나눌 할): 비율·나눔 [훈독: わり]",
+          "引(끌 인): 빼다·깎다 [훈독: ひき → びき]"
+        ],
+        mnemonic: "10% 할인은 1割引き(이치와리비키)!"
+      },
+      {
+        kanji: "革", kana: "かわ", kr: "카와",
+        accepts: ["카와"],
+        meaning: "가죽", pos: "명사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 2박자(か+わ) 훈독 명사입니다. 皮(껍질·가죽)와 발음이 같습니다.",
+        structure: [
+          "革(가죽 혁): 무두질한 가죽 [훈독: かわ]"
+        ],
+        mnemonic: "가죽 구두는 革靴(카와구츠)!"
+      },
+      {
+        kanji: "詰め込む", kana: "つめこむ", kr: "츠메코무",
+        accepts: ["츠메코무", "쓰메코무"],
+        meaning: "채워 넣다, 쑤셔 넣다", pos: "타동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(つ+め+こ+む) 훈독 복합동사입니다.",
+        structure: [
+          "詰め(츠메): 詰める(채우다)의 연용형",
+          "込む(코무): 안으로 넣다 [훈독: こ-む]"
+        ],
+        mnemonic: "가방에 짐을 잔뜩 '츠메코무(채워 넣다)'!"
+      },
+      {
+        kanji: "原料", kana: "げんりょう", kr: "겐료-",
+        accepts: ["겐료-", "겐료우"],
+        meaning: "원료", pos: "명사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 주의] 料(りょう)는 장음 '료-'(또는 '료우')입니다.",
+        structure: [
+          "原(언덕 원/원래 원): 원천 [음독: げん]",
+          "料(헤아릴 료): 재료·원료 [음독: りょう]"
+        ],
+        mnemonic: "제품의 원료는 原料(겐료- / 겐료우)!"
+      },
+      {
+        kanji: "ばらばら", kana: "ばらばら", kr: "바라바라",
+        accepts: ["바라바라"],
+        meaning: "제각각, 제각기, 뿔뿔이", pos: "부사·형용동사·명사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자 의태어입니다. 첫 글자 'ば(바)' 탁음에 주의하세요.",
+        structure: [
+          "흩어지거나 의견·모습 등이 제각각인 모양을 나타냅니다."
+        ],
+        mnemonic: "의견이 '바라바라(제각각)'로 갈린다고 할 때 씁니다."
+      },
+      {
+        kanji: "行先", kana: "ゆきさき", kr: "유키사키",
+        accepts: ["유키사키", "이키사키"],
+        meaning: "행선지, 목적지", pos: "명사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(ゆ+き+さ+き) 훈독 복합명사입니다. (行き先로도 쓰며 い키사키도 통용됩니다.)",
+        structure: [
+          "行(갈 행): 가다 [훈독: ゆき / 이키]",
+          "先(먼저 선): 향하는 곳 [훈독: さき]"
+        ],
+        mnemonic: "전철·버스 행선지 안내는 行先(유키사키 / 이키사키)!"
+      },
+      {
+        kanji: "重大", kana: "じゅうだい", kr: "쥬-다이",
+        accepts: ["쥬-다이", "쥬우다이"],
+        meaning: "중대, 중대함", pos: "명사·형용동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음+탁음 주의] 重(じゅう)는 탁음 장음 '쥬-'(또는 '쥬우')이며, 大(だい)는 탁음 '다이'입니다.",
+        structure: [
+          "重(무거울 중): 매우 중요하고 무거움 [음독: じゅう]",
+          "大(큰 대): 큼 [음독: だい]"
+        ],
+        mnemonic: "중대한 결정은 重大な決定(쥬-다이나 켓테-)!"
+      },
+      {
+        kanji: "見本", kana: "みほん", kr: "미혼",
+        accepts: ["미혼"],
+        meaning: "견본, 샘플", pos: "명사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(み+ほ+ん) 훈독+음독 복합명사입니다.",
+        structure: [
+          "見(볼 견): 보고 참고함 [훈독: み]",
+          "本(근본 본): 기준·원형 [음독: ほん]"
+        ],
+        mnemonic: "보고 참고하는 샘플·견본이 見本(미혼)!"
+      },
+      {
+        kanji: "交流", kana: "こうりゅう", kr: "코-류-",
+        accepts: ["코-류-", "코우류우"],
+        meaning: "교류", pos: "명사·する동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 2연속 주의] 交(こう)와 流(りゅう) 모두 장음입니다.",
+        structure: [
+          "交(사귈 교): 사귐 [음독: こう]",
+          "流(흐를 류): 흐름 [음독: りゅう]"
+        ],
+        mnemonic: "문화 교류·국제 교류 모두 交流(코-류- / 코우류우)!"
+      },
+      {
+        kanji: "慌てる", kana: "あわてる", kr: "아와테루",
+        accepts: ["아와테루"],
+        meaning: "당황하다, 허둥대다, 서두르다", pos: "자동사 2그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(あ+わ+て+る) 훈독 동사입니다.",
+        structure: [
+          "慌(당황할 황): 당황하고 서두르다 [훈독: あわ-てる]"
+        ],
+        mnemonic: "'당황하지 마!'는 慌てないで(아와테나이데)!"
+      },
+      {
+        kanji: "だるい", kana: "だるい", kr: "다루이",
+        accepts: ["다루이", "타루이"],
+        meaning: "나른하다, 몸이 무겁다", pos: "い형용사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(だ+る+い) 형용사입니다.",
+        structure: [
+          "피곤하거나 나른해 몸이 무겁고 무기력한 느낌을 나타내는 い형용사입니다."
+        ],
+        mnemonic: "온몸이 나른할 때 '다루이'!"
+      },
+      {
+        kanji: "重なる", kana: "かさなる", kr: "카사나루",
+        accepts: ["카사나루"],
+        meaning: "겹치다, 포개지다", pos: "자동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(か+さ+な+る) 훈독 자동사입니다. (타동사 '겹치다·포개다'는 重ねる[카사네루])",
+        structure: [
+          "重(겹칠 중/무거울 중): 위로 겹쳐 쌓이다 [훈독: かさ-なる]"
+        ],
+        mnemonic: "일정이 겹치다는 予定が重なる(요테-가 카사나루)!"
+      },
+      {
+        kanji: "掴む", kana: "つかむ", kr: "츠카무",
+        accepts: ["츠카무", "쓰카무"],
+        meaning: "잡다, 쥐다, 움켜쥐다", pos: "타동사 1그룹", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 3박자(つ+か+む) 훈독 동사입니다.",
+        structure: [
+          "掴(움켜쥘 과): 손으로 꽉 잡거나 쥐다 [훈독: つか-む]"
+        ],
+        mnemonic: "손잡이나 기회를 꽉 '츠카무(잡다·쥐다)'!"
+      },
+      {
+        kanji: "姪", kana: "めい", kr: "메-",
+        accepts: ["메-", "메이"],
+        meaning: "조카딸, 여자조카", pos: "명사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [장음 주의] 姪(めい)는 장음 '메-'(또는 '메이')로 읽습니다. (조카아들·남자조카는 甥[오이])",
+        structure: [
+          "姪(조카 질): 형제자매의 딸 [훈독: めい]"
+        ],
+        mnemonic: "여자조카는 姪(메- / 메이), 남자조카는 甥(오이)!"
+      },
+      {
+        kanji: "翌年", kana: "よくねん", kr: "요쿠넨",
+        accepts: ["요쿠넨"],
+        meaning: "이듬해, 다음 해, 익년", pos: "명사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(よ+く+ね+ん) 음독 명사입니다.",
+        structure: [
+          "翌(다음 익): 다음 해 [음독: よく]",
+          "年(해 년): 해 [음독: ねん]"
+        ],
+        mnemonic: "작년은 昨年(사쿠넨), 올해는 今年(코토시), 이듬해는 翌年(요쿠넨)!"
+      },
+      {
+        kanji: "眩しい", kana: "まぶしい", kr: "마부시이",
+        accepts: ["마부시이", "마부시-"],
+        meaning: "눈부시다", pos: "い형용사", tags: ["NEW"], hasPhonetic: false,
+        phoneticNote: "장음·촉음 없는 4박자(ま+ぶ+し+い) 훈독 형용사입니다. 'ぶ(부)' 탁음에 주의하세요.",
+        structure: [
+          "眩(눈부실 현): 빛이 강해 눈이 부시다 [훈독: まぶ-しい]"
+        ],
+        mnemonic: "햇빛이 너무 눈부실 때 '마부시이(눈부셔!)'!"
+      },
+      {
+        kanji: "がっかりする", kana: "がっかりする", kr: "갓카리스루",
+        accepts: ["갓카리스루", "갓카리"],
+        meaning: "실망하다, 낙담하다, 맥이 빠지다", pos: "동사 する동사", tags: ["NEW"], hasPhonetic: true,
+        phoneticNote: "⚡ [촉음+탁음 주의] がっ(갓)에 촉음 'っ'가 들어가 끊어 읽습니다. 첫 글자 'が(가)' 탁음에도 주의하세요.",
+        structure: [
+          "기대가 어긋나거나 힘이 빠져 낙담하는 표현으로, 'がっかりだ' 형태로도 쓰입니다."
+        ],
+        mnemonic: "시험이나 기대가 무너졌을 때 '갓카리 스루(실망하다)'!"
       }
     ];
+
+
+    // ================= 하이브리드 한자 기원 SVG & 부수 자동/정밀 분석 엔진 =================
+    const VISUAL_ORIGIN_DIAGRAMS = {
+      "母": {
+        steps: ["무릎 꿇고 수유하는 어머니", "가슴의 두 점 강조(갑골문)", "현대 한자 母(어머니 모)"],
+        caption: "어머니가 무릎을 꿇고 두 팔로 아이를 안아 젖을 먹이는 모습을 본뜬 상형자입니다. 안쪽의 두 점(丶)이 핵심 단서입니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="18" r="8" stroke="#0369a1" stroke-width="2.2" fill="#e0f2fe"/>
+          <path d="M22 28 C16 36, 18 52, 34 54 L44 54" stroke="#0369a1" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="31" cy="37" r="2" fill="#dc2626"/>
+          <circle cx="37" cy="40" r="2" fill="#dc2626"/>
+          <path d="M58 36 L74 36 M69 31 L74 36 L69 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M92 18 L114 16 L110 52 L88 50 Z" stroke="#334155" stroke-width="2.2"/>
+          <line x1="84" y1="34" x2="118" y2="34" stroke="#334155" stroke-width="2"/>
+          <circle cx="99" cy="25" r="2.2" fill="#dc2626"/>
+          <circle cx="99" cy="42" r="2.2" fill="#dc2626"/>
+          <path d="M126 36 L142 36 M137 31 L142 36 L137 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="148" y="45" font-size="26" font-weight="800" fill="#0f172a">母</text>
+        </svg>`
+      },
+      "困": {
+        steps: ["울타리(囗) 안의 나무(木)", "사방이 막혀 자라지 못함", "현대 한자 困(곤란할 곤)"],
+        caption: "사방을 둘러싼 담장(囗) 안에 나무(木)가 갇혀 뻗어나가지 못하고 답답해하는 모습에서 '곤란하다·막히다'라는 뜻이 생겼습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="14" y="14" width="38" height="44" rx="4" stroke="#b45309" stroke-width="2.4" fill="#fef3c7"/>
+          <line x1="33" y1="22" x2="33" y2="52" stroke="#15803d" stroke-width="2.5"/>
+          <path d="M22 34 L33 27 L44 34" stroke="#15803d" stroke-width="2.2" fill="none"/>
+          <path d="M33 38 L23 47 M33 38 L43 47" stroke="#15803d" stroke-width="2"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="88" y="16" width="32" height="38" stroke="#334155" stroke-width="2.2"/>
+          <line x1="104" y1="21" x2="104" y2="49" stroke="#15803d" stroke-width="2"/>
+          <line x1="93" y1="32" x2="115" y2="32" stroke="#15803d" stroke-width="2"/>
+          <path d="M104 32 L94 45 M104 32 L114 45" stroke="#15803d" stroke-width="1.8"/>
+          <path d="M128 36 L142 36 M137 31 L142 36 L137 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="146" y="45" font-size="26" font-weight="800" fill="#0f172a">困</text>
+        </svg>`
+      },
+      "移": {
+        steps: ["벼(禾) + 많음(多)", "무성해진 모종을 옮겨 심음", "현대 한자 移(옮길 이)"],
+        caption: "한곳에 벼(禾)가 너무 많이(多) 자라면 다른 논으로 옮겨 심어야(이앙) 하는 농사 모습에서 '옮기다'라는 뜻이 나왔습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 52 L22 24 C22 18, 15 18, 13 22" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="14" y1="32" x2="30" y2="32" stroke="#15803d" stroke-width="2"/>
+          <path d="M22 32 L14 44 M22 32 L30 44" stroke="#15803d" stroke-width="2"/>
+          <path d="M38 24 C45 24, 52 32, 42 46" stroke="#d97706" stroke-width="2.2" stroke-dasharray="3 2"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="86" y="44" font-size="22" font-weight="700" fill="#15803d">禾</text>
+          <text x="108" y="44" font-size="22" font-weight="700" fill="#b45309">多</text>
+          <path d="M132 36 L145 36 M140 31 L145 36 L140 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="45" font-size="25" font-weight="800" fill="#0f172a">移</text>
+        </svg>`
+      },
+      "泣": {
+        steps: ["물방울(氵) + 서다(立)", "서서 눈물을 흘리며 욺", "현대 한자 泣(울 읍)"],
+        caption: "사람이 고개를 숙이고 서서(立) 뺨을 타고 흐르는 물방울(氵=눈물)을 흘리는 모습에서 '(사람이) 울다'가 되었습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 20 C18 27, 18 32, 22 32 C26 32, 26 27, 22 20 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.6"/>
+          <path d="M22 38 C18 45, 18 50, 22 50 C26 50, 26 45, 22 38 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.6"/>
+          <circle cx="42" cy="20" r="6" stroke="#334155" stroke-width="2"/>
+          <line x1="42" y1="26" x2="42" y2="48" stroke="#334155" stroke-width="2.2"/>
+          <line x1="32" y1="52" x2="52" y2="52" stroke="#334155" stroke-width="2.2"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="86" y="44" font-size="22" font-weight="700" fill="#0284c7">氵</text>
+          <text x="108" y="44" font-size="22" font-weight="700" fill="#334155">立</text>
+          <path d="M132 36 L145 36 M140 31 L145 36 L140 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="45" font-size="25" font-weight="800" fill="#0f172a">泣</text>
+        </svg>`
+      },
+      "休": {
+        steps: ["사람(亻) + 나무(木)", "나무 그늘에 기대어 쉼", "현대 한자 休(쉴 휴)"],
+        caption: "뙤약볕 아래 일하던 사람(亻)이 큰 나무(木) 그늘에 몸을 기대고 숨을 고르는 모습에서 '쉬다·멈추다'가 되었습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="21" cy="24" r="5" stroke="#334155" stroke-width="2"/>
+          <path d="M21 29 L17 50 M21 35 L29 41" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="42" y1="16" x2="42" y2="54" stroke="#15803d" stroke-width="2.6"/>
+          <path d="M29 28 Q42 14 55 28" stroke="#15803d" stroke-width="2.4" fill="#dcfce7"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="86" y="44" font-size="22" font-weight="700" fill="#334155">亻</text>
+          <text x="108" y="44" font-size="22" font-weight="700" fill="#15803d">木</text>
+          <path d="M132 36 L145 36 M140 31 L145 36 L140 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="45" font-size="25" font-weight="800" fill="#0f172a">休</text>
+        </svg>`
+      },
+      "折": {
+        steps: ["손(扌) + 도끼(斤)", "도끼로 나뭇가지를 꺾음", "현대 한자 折(꺾을 절)"],
+        caption: "손(扌)에 도끼(斤)를 쥐고 나무를 내려쳐 부러뜨리는 모습에서 '꺾다·부러지다·방향을 꺾다(좌회전·우회전)'의 뜻이 나왔습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 46 L26 24 M15 32 L30 30" stroke="#0369a1" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M36 20 L50 20 L48 34 L36 30 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+          <line x1="38" y1="30" x2="38" y2="52" stroke="#334155" stroke-width="2.3"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="86" y="44" font-size="22" font-weight="700" fill="#0369a1">扌</text>
+          <text x="108" y="44" font-size="22" font-weight="700" fill="#334155">斤</text>
+          <path d="M132 36 L145 36 M140 31 L145 36 L140 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="45" font-size="25" font-weight="800" fill="#0f172a">折</text>
+        </svg>`
+      },
+      "脱": {
+        steps: ["몸·살(月) + 벗어남(兌)", "몸에서 겉옷·허물을 벗음", "현대 한자 脱(벗을 탈)"],
+        caption: "왼쪽 육달월(月=신체·피부)에 오른쪽 兌(기쁘게 빠져나옴)가 결합해, 몸에 걸친 옷이나 신발을 벗어던진다는 뜻이 되었습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="16" y="18" width="16" height="36" rx="6" stroke="#be123c" stroke-width="2.2" fill="#ffe4e6"/>
+          <line x1="16" y1="30" x2="32" y2="30" stroke="#be123c" stroke-width="1.8"/>
+          <line x1="16" y1="41" x2="32" y2="41" stroke="#be123c" stroke-width="1.8"/>
+          <path d="M38 26 C46 22, 52 34, 44 48" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="3 2"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="86" y="44" font-size="22" font-weight="700" fill="#be123c">月</text>
+          <text x="108" y="44" font-size="22" font-weight="700" fill="#334155">兌</text>
+          <path d="M132 36 L145 36 M140 31 L145 36 L140 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="45" font-size="25" font-weight="800" fill="#0f172a">脱</text>
+        </svg>`
+      },
+      "逃": {
+        steps: ["길·이동(辶) + 갈라짐(兆)", "위험을 피해 갈림길로 달아남", "현대 한자 逃(도망할 도)"],
+        caption: "조짐이 갈라지는 모습(兆)에 발걸음(辶=쉬엄쉬엄 갈 착)이 더해져, 위험한 기미를 눈치채고 재빨리 달아난다는 뜻이 되었습니다.",
+        svg: `<svg width="175" height="72" viewBox="0 0 175 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 48 Q32 48 52 52" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M32 44 L32 20 M32 28 L22 22 M32 28 L44 22" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M62 36 L78 36 M73 31 L78 36 L73 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="86" y="44" font-size="22" font-weight="700" fill="#0284c7">辶</text>
+          <text x="108" y="44" font-size="22" font-weight="700" fill="#334155">兆</text>
+          <path d="M132 36 L145 36 M140 31 L145 36 L140 41" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+          <text x="148" y="45" font-size="25" font-weight="800" fill="#0f172a">逃</text>
+        </svg>`
+      }
+    };
+
+    const RADICAL_KNOWLEDGE = [
+      { char: "氵", name: "삼수변 (물 수)", role: "의미부", shift: "물·액체·눈물·흐름·깊이의 뉘앙스를 부여합니다. (예: 泣·涙·深·浅·溶·渡)" },
+      { char: "扌", name: "재방변 (손 수)", role: "의미부", shift: "손으로 꺾고, 던지고, 닦고, 짜는 구체적 동작을 만듭니다. (예: 折·投·拭·絞)" },
+      { char: "辶", name: "책받침 (쉬엄쉬엄 갈 착)", role: "의미부", shift: "길·이동·방향·시간 경과의 의미를 더합니다. (예: 返·退·逃·通·選·遅·迷)" },
+      { char: "忄", name: "심방변 (마음 심)", role: "의미부", shift: "감정·심리·성격·태도와 관련된 뜻을 만듭니다. (예: 情·怪)" },
+      { char: "心", name: "마음 심", role: "의미부", shift: "글자 아래에 놓여 슬픔·그리움·의지 같은 내면 감정을 나타냅니다. (예: 悲·恋·意)" },
+      { char: "亻", name: "사람인변 (사람 인)", role: "의미부", shift: "사람의 행동·신분·관계를 나타냅니다. (예: 他·停·個·住·任·優)" },
+      { char: "月", name: "육달월 (몸 육)", role: "의미부", shift: "달이 아니라 신체의 일부(배·가슴·살)를 뜻합니다. (예: 腹·脱·勝)" },
+      { char: "艹", name: "초두머리 (풀 초)", role: "의미부", shift: "식물·풀·약초 또는 얇고 부드러운 성질을 나타냅니다. (예: 苦·薬·若·薄)" },
+      { char: "禾", name: "벼 화", role: "의미부", shift: "곡식·농사·계절이나 미세한 단위를 나타냅니다. (예: 移·秒·科)" },
+      { char: "糸", name: "실 사", role: "의미부", shift: "실처럼 가늘거나, 실을 엮어 맺고 끝내는 뜻을 만듭니다. (예: 終·細·組·経·緩·絞)" },
+      { char: "刂", name: "선칼도방 (칼 도)", role: "의미부", shift: "칼로 자르고 나누고 끊어내는 행위를 뜻합니다. (예: 割·断·別)" },
+      { char: "石", name: "돌 석", role: "의미부", shift: "돌처럼 단단하고 굳건한 성질을 나타냅니다. (예: 硬·確·礎)" },
+      { char: "木", name: "나무 목", role: "의미부", shift: "나무·목재·식물 또는 틀·구조물을 나타냅니다. (예: 困·横·枯)" },
+      { char: "宀", name: "갓머리 (집 면)", role: "의미부", shift: "지붕 아래 집·공간·안정·완성을 뜻합니다. (예: 完·家·容·実·宅)" },
+      { char: "言", name: "말씀 언", role: "의미부", shift: "말·언어·설명·번역·조사의 의미를 더합니다. (예: 計·調·訳)" }
+    ];
+
+    const CONFUSABLE_NOTES = {
+      "移す": "写す(うつす: 베끼다·사진 찍다)와 발음이 완전히 같습니다. 禾+多가 있으면 '옮기다(移す)'입니다.",
+      "泣く": "鳴く(なく: 새·동물이 울다)와 발음이 같습니다. 사람 눈물은 물수변(氵)이 있는 泣く를 씁니다.",
+      "返す": "帰る(카에루: 집에 돌아가다)와 구별하세요. 返す(카에스)는 빌린 물건이나 돈을 '돌려주다'는 타동사입니다.",
+      "包丁": "앞 글자 包를 탁음 '보우'로 잘못 읽기 쉽지만 청음 '호우쵸우(ほうちょう)'가 정답입니다.",
+      "選手": "先週(센슈우: 지난주)는 장음, 選手(센슈: 선수)는 단음입니다. 운동선수는 발이 빨라 짧게 끊는다고 기억하세요.",
+      "厚い": "暑い(날씨가 덥다) · 熱い(물·음식이 뜨겁다) · 厚い(책·옷감이 두껍다)는 모두 '아츠이'로 읽습니다.",
+      "硬い": "固い(굳다·단단하다) · 堅い(견실하다) · 硬い(돌처럼 딱딱하다)는 모두 '카타이'로 읽습니다.",
+      "測る": "量る(무게·부피를 재다) · 計る(시간·수를 재다) · 測る(길이·깊이·온도를 재다) 모두 '하카루'입니다.",
+      "関わる": "関わる(관계되다)와 変わる(바뀌다)는 모두 '카와루'로 읽으니 한자 부수(門 vs 恋윗부분)로 구별하세요.",
+      "関心": "感心(칸신: 감탄함)과 발음이 같습니다. 関(관계할 관)이면 '관심', 感(느낄 감)이면 '감탄'입니다.",
+      "経つ": "立つ(타츠: 서다) · 建つ(타츠: 건물이 세워지다) · 経つ(타츠: 시간이 지나다) 모두 '타츠'입니다.",
+      "要る": "居る(이루: 사람·동물이 있다) · 入る(이루: 들어가다) · 要る(이루: 필요하다) 모두 '이루'입니다.",
+      "空": "하늘을 뜻할 때는 そら(소라), 속이 텅 비어 있을 때는 から(카라), 음독 복합어(空白)에서는 くう(쿠우)로 읽습니다.",
+      "父母": "음독은 ふぼ(후보), 훈독은 ちちはは(치치하하)입니다. 시험에서는 2박자 음독 '후보'가 자주 출제됩니다.",
+      "首都": "舅(しゅうと: 시아버지)는 장음 '슈우토', 首都(しゅと: 수도)는 단음 '슈토'입니다."
+    };
+
+    function getHybridAnalysis(item) {
+      const kanjiStr = item.kanji || "";
+      const structList = item.structure || [];
+
+      // 1. Visual diagram lookup (check if any character in item.kanji has a custom diagram)
+      let matchedDiagram = null;
+      for (const ch of kanjiStr) {
+        if (VISUAL_ORIGIN_DIAGRAMS[ch]) {
+          matchedDiagram = VISUAL_ORIGIN_DIAGRAMS[ch];
+          break;
+        }
+      }
+
+      // 2. Origin text
+      let originText = item.originNote || "";
+      if (!originText) {
+        if (matchedDiagram) {
+          originText = matchedDiagram.caption;
+        } else {
+          const originLine = structList.find(s => s.includes("유래") || s.includes("모습") || s.includes("본뜬") || s.includes("상형"));
+          if (originLine) {
+            originText = originLine.replace(/^[^:]+:\s*/, "");
+          } else {
+            originText = `${kanjiStr} (${item.kana}): ${structList[0] || "한자 각 글자의 본래 뜻이 결합하여 현재 의미를 이룹니다."}`;
+          }
+        }
+      }
+
+      // 3. Radical detection & shift
+      const detectedRadicals = [];
+      const joinedText = kanjiStr + " " + structList.join(" ");
+      RADICAL_KNOWLEDGE.forEach(rad => {
+        if (joinedText.includes(rad.char)) {
+          detectedRadicals.push(rad);
+        }
+      });
+
+      let radicalShiftText = item.radicalShift || "";
+      if (!radicalShiftText && detectedRadicals.length > 0) {
+        radicalShiftText = `핵심 부수 [${detectedRadicals[0].char} · ${detectedRadicals[0].name}]: ${detectedRadicals[0].shift}`;
+      }
+
+      // 4. Confusable comparison
+      const confusableText = item.confusable || CONFUSABLE_NOTES[kanjiStr] || "";
+
+      return {
+        matchedDiagram,
+        originText,
+        detectedRadicals,
+        radicalShiftText,
+        confusableText
+      };
+    }
 
     const STORAGE_KEYS = {
       bookmarks: "jp_kanji_bookmarks_v2",
@@ -4341,8 +5259,25 @@
     const ttsStatus = document.getElementById("ttsStatus");
     const fbMeaning = document.getElementById("fbMeaning");
     const fbPhonetic = document.getElementById("fbPhonetic");
+    const fbOriginText = document.getElementById("fbOriginText");
+    const fbOriginFlow = document.getElementById("fbOriginFlow");
+    const fbRadicalTags = document.getElementById("fbRadicalTags");
     const fbStructure = document.getElementById("fbStructure");
+    const fbRadicalShift = document.getElementById("fbRadicalShift");
+    const fbConfusableBox = document.getElementById("fbConfusableBox");
+    const fbConfusable = document.getElementById("fbConfusable");
     const fbMnemonic = document.getElementById("fbMnemonic");
+    const deepRoutineWrap = document.getElementById("deepRoutineWrap");
+    const deepRoutineTitle = document.getElementById("deepRoutineTitle");
+    const deepStage1Box = document.getElementById("deepStage1Box");
+    const deepSoundAnchor = document.getElementById("deepSoundAnchor");
+    const deepStage2Box = document.getElementById("deepStage2Box");
+    const deepStoryMnemonic = document.getElementById("deepStoryMnemonic");
+    const deepCollocations = document.getElementById("deepCollocations");
+    const deepStage3Box = document.getElementById("deepStage3Box");
+    const deepDerivatives = document.getElementById("deepDerivatives");
+    const deepStage4Box = document.getElementById("deepStage4Box");
+    const deepExamPoints = document.getElementById("deepExamPoints");
     const bookmarkBtn = document.getElementById("bookmarkBtn");
     const nextBtn = document.getElementById("nextBtn");
 
@@ -4819,6 +5754,39 @@
       fbMeaning.innerHTML = `<strong>${item.meaning}</strong> <span style="color:#64748b;">(${item.pos})</span>`;
       fbPhonetic.textContent = item.phoneticNote;
 
+      const hybrid = getHybridAnalysis(item);
+
+      fbOriginText.textContent = hybrid.originText;
+      if (hybrid.matchedDiagram) {
+        const stepsHtml = hybrid.matchedDiagram.steps
+          .map((st, i) => (i > 0 ? `<span class="step-arrow">➔</span>` : "") + `<span class="step-pill">${st}</span>`)
+          .join("");
+        fbOriginFlow.innerHTML = `
+          <div class="origin-svg-wrap">${hybrid.matchedDiagram.svg}</div>
+          <div class="origin-steps">
+            <div class="origin-step-badges">${stepsHtml}</div>
+            <div style="font-size:0.84rem; color:#475569;">그림의 핵심 윤곽이 한자 획으로 굳어진 흐름을 눈으로 익혀보세요.</div>
+          </div>
+        `;
+        fbOriginFlow.style.display = "flex";
+      } else {
+        fbOriginFlow.style.display = "none";
+        fbOriginFlow.innerHTML = "";
+      }
+
+      fbRadicalTags.innerHTML = "";
+      if (hybrid.detectedRadicals.length > 0) {
+        hybrid.detectedRadicals.forEach(rad => {
+          const chip = document.createElement("span");
+          chip.className = "radical-chip";
+          chip.textContent = `${rad.char} ${rad.name} (${rad.role})`;
+          fbRadicalTags.appendChild(chip);
+        });
+        fbRadicalTags.style.display = "flex";
+      } else {
+        fbRadicalTags.style.display = "none";
+      }
+
       fbStructure.innerHTML = "";
       (item.structure || []).forEach(line => {
         const li = document.createElement("li");
@@ -4826,12 +5794,92 @@
         fbStructure.appendChild(li);
       });
 
+      if (hybrid.radicalShiftText) {
+        fbRadicalShift.textContent = "💡 " + hybrid.radicalShiftText;
+        fbRadicalShift.style.display = "block";
+      } else {
+        fbRadicalShift.style.display = "none";
+      }
+
+      if (hybrid.confusableText) {
+        fbConfusable.textContent = hybrid.confusableText;
+        fbConfusableBox.style.display = "block";
+      } else {
+        fbConfusableBox.style.display = "none";
+      }
+
       fbMnemonic.textContent = item.mnemonic;
+
+      // 🧠 [4단계 풀버전 정밀 분석] 슬롯 렌더링
+      const hasDeep = Boolean(
+        item.soundAnchor ||
+        item.storyMnemonic ||
+        (item.collocations && item.collocations.length) ||
+        (item.derivatives && item.derivatives.length) ||
+        (item.examPoints && item.examPoints.length)
+      );
+
+      if (hasDeep) {
+        deepRoutineTitle.textContent = `🧠 [4단계 뇌각인 풀버전 정밀 분석] ${item.kanji} (${item.kana})`;
+
+        if (item.soundAnchor) {
+          deepSoundAnchor.textContent = item.soundAnchor;
+          deepStage1Box.style.display = "block";
+        } else {
+          deepStage1Box.style.display = "none";
+        }
+
+        if (item.storyMnemonic || (item.collocations && item.collocations.length)) {
+          deepStoryMnemonic.textContent = item.storyMnemonic || "";
+          deepStoryMnemonic.style.display = item.storyMnemonic ? "block" : "none";
+          if (item.collocations && item.collocations.length) {
+            deepCollocations.innerHTML = "<strong>⚡ 실전 단골 매칭 문맥:</strong><br/>" +
+              item.collocations.map(c => `• ${c}`).join("<br/>");
+            deepCollocations.style.display = "block";
+          } else {
+            deepCollocations.style.display = "none";
+          }
+          deepStage2Box.style.display = "block";
+        } else {
+          deepStage2Box.style.display = "none";
+        }
+
+        if (item.derivatives && item.derivatives.length) {
+          deepDerivatives.innerHTML = "";
+          item.derivatives.forEach(d => {
+            const li = document.createElement("li");
+            li.textContent = d;
+            deepDerivatives.appendChild(li);
+          });
+          deepStage3Box.style.display = "block";
+        } else {
+          deepStage3Box.style.display = "none";
+        }
+
+        if (item.examPoints && item.examPoints.length) {
+          deepExamPoints.innerHTML = "";
+          item.examPoints.forEach(ep => {
+            const li = document.createElement("li");
+            li.textContent = ep;
+            deepExamPoints.appendChild(li);
+          });
+          deepStage4Box.style.display = "block";
+        } else {
+          deepStage4Box.style.display = "none";
+        }
+
+        deepRoutineWrap.classList.add("active");
+      } else {
+        deepRoutineWrap.classList.remove("active");
+      }
+
       feedbackArea.style.display = "block";
       feedbackArea.classList.add("show");
       updateStatsUI();
 
-      setTimeout(() => nextBtn.focus(), 30);
+      feedbackArea.style.display = "block";
+      feedbackArea.classList.add("show");
+      updateStatsUI();
     }
 
     function handleDontKnow() {
@@ -4944,8 +5992,16 @@
         document.getElementById("newAccepts").value = extraAccepts.join(", ");
         document.getElementById("newMeaning").value = target.meaning || "";
         document.getElementById("newPhonetic").value = target.phoneticNote || "";
+        document.getElementById("newOrigin").value = target.originNote || "";
         document.getElementById("newStructure").value = (target.structure || []).join("\n");
+        document.getElementById("newRadicalShift").value = target.radicalShift || "";
+        document.getElementById("newConfusable").value = target.confusable || "";
         document.getElementById("newMnemonic").value = target.mnemonic || "";
+        document.getElementById("newSoundAnchor").value = target.soundAnchor || "";
+        document.getElementById("newStoryMnemonic").value = target.storyMnemonic || "";
+        document.getElementById("newCollocations").value = (target.collocations || []).join("\n");
+        document.getElementById("newDerivatives").value = (target.derivatives || []).join("\n");
+        document.getElementById("newExamPoints").value = (target.examPoints || []).join("\n");
         document.getElementById("newHasPhonetic").checked = Boolean(target.hasPhonetic);
       } else {
         addModalTitle.textContent = "➕ 새 단어 추가";
@@ -5089,8 +6145,16 @@
       const acceptsRaw = document.getElementById("newAccepts").value.trim();
       const meaning = document.getElementById("newMeaning").value.trim();
       const phoneticNote = document.getElementById("newPhonetic").value.trim() || "장음·촉음 발음 박자에 유의하세요.";
+      const originNote = document.getElementById("newOrigin").value.trim();
       const structureRaw = document.getElementById("newStructure").value.trim();
+      const radicalShift = document.getElementById("newRadicalShift").value.trim();
+      const confusable = document.getElementById("newConfusable").value.trim();
       const mnemonic = document.getElementById("newMnemonic").value.trim() || "소리 내어 반복해서 읽으며 연상하세요.";
+      const soundAnchor = document.getElementById("newSoundAnchor").value.trim();
+      const storyMnemonic = document.getElementById("newStoryMnemonic").value.trim();
+      const collocationsRaw = document.getElementById("newCollocations").value.trim();
+      const derivativesRaw = document.getElementById("newDerivatives").value.trim();
+      const examPointsRaw = document.getElementById("newExamPoints").value.trim();
       const hasPhonetic = document.getElementById("newHasPhonetic").checked;
 
       if (!kanji || !kana || !kr || !meaning) return;
@@ -5104,6 +6168,8 @@
         ? structureRaw.split(/\n+/).map(s => s.trim()).filter(Boolean)
         : [`표기: ${kanji} / 읽기: ${kana}`];
 
+      const splitLines = (raw) => raw ? raw.split(/\n+/).map(s => s.trim()).filter(Boolean) : [];
+
       const entryData = {
         kanji,
         kana,
@@ -5114,8 +6180,16 @@
         tags: ["CUSTOM"],
         hasPhonetic,
         phoneticNote,
+        originNote,
         structure: structureLines,
-        mnemonic
+        radicalShift,
+        confusable,
+        mnemonic,
+        soundAnchor,
+        storyMnemonic,
+        collocations: splitLines(collocationsRaw),
+        derivatives: splitLines(derivativesRaw),
+        examPoints: splitLines(examPointsRaw)
       };
 
       if (editingCustomIndex >= 0 && customWords[editingCustomIndex]) {
